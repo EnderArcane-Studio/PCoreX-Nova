@@ -1,4 +1,4 @@
-# TR-EN 196M parameterized — Hugging Face + TPU Compatible Language Model
+# PCoreX Nova, Hugging Face + TPU Compatible Language Model
 
 A ~196M-parameter, decoder-only (GPT-style) language model for Turkish + English.
 It is a full **Hugging Face `transformers` architecture**: built on `PreTrainedModel`,
